@@ -51,12 +51,6 @@ An AI agent built with **smolagents** and **Qwen2.5-Coder** (via HuggingFace) th
 
 ---
 
-### 🅿️ [Parq — Parking App](https://github.com/vtsalas/parq)
-A parking mobile app concept. Full UI/UX designed in **Figma**. Currently exploring the backend side as a learning project.
-`Figma` `UI/UX Design`
-
----
-
 ### ⚙️ [C++ Projects](https://github.com/vtsalas/cpp-projects)
 A collection of C++ implementations from NTUA's Programming Techniques course.
 
